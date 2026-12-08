@@ -18,6 +18,8 @@ import netCDF4
 import matplotlib.dates as mdates
 from matplotlib.ticker import AutoMinorLocator
  
+pwd = '/datos/MOD/Copernicus/GSEPS/'
+
 #Load NetCDF4 file
 dshMO = xr.open_dataset("C:/Users/amich/SURE/Python/UKMetO_EC_tprecip_HIND_1ML.nc", engine='netcdf4')
 dsMO = xr.open_dataset("C:/Users/amich/SURE/Python/UKMetO_EC_tprecip_FORE_MLs.nc", engine='netcdf4')
